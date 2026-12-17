@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-teal-deep: #1e4d5c;
+  --color-teal-mid: #2c6a7d;
+  --color-sun: #f5a94a;
+  --color-peach: #fdebd9;
+  --color-cream: #fff4dc;
+  --color-page: #e7eef0;
+  --color-ink: #17333d;
+}
+
+@layer base {
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-sun);
+    outline-offset: 2px;
+  }
+}
