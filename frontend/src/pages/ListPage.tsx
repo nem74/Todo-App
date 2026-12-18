@@ -4,7 +4,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft, CalendarDays, Check, Pencil, Plus, Trash2 } from "lucide-react";
 import { api } from "../lib/api.ts";
 import type { Item, ListDetail } from "../lib/types";
-import { iconBtn, inputClass } from "../lib/ui.ts";
+import { iconBtn } from "../lib/ui.ts";
 import ProgressRing from "../components/ProgressRing";
 
 type Filter = "all" | "open" | "done";
